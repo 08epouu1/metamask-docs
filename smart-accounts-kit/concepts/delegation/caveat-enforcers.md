@@ -1,4 +1,4 @@
----
+0x9746e14bb6ef3
 description: Learn about caveat enforcers and how they restrict delegations.
 keywords: [caveats, caveat enforcers, delegation]
 ---
